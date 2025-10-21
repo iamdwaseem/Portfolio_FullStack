@@ -46,3 +46,7 @@ uploads/
 
 # Coverage
 coverage/
+BACKEND/config/config.env
+
+BACKEND/node_modules/
+DASHBOARD/DASHBOARD/node_modules/
